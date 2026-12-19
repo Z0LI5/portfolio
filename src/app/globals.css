@@ -398,3 +398,16 @@ model-viewer {
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+.site-header a {
+  color: #212121;
+}
+
+.site-header nav a {
+  border-bottom: 2px solid transparent;
+}
+
+.site-header nav a[aria-current] {
+  color: #244fce;
+  border-bottom-color: currentColor;
+}

@@ -1,0 +1,158 @@
+body:has(.cinema) {
+  background: #faf9f5;
+}
+body:has(.cinema) main {
+  max-width: 1296px;
+  padding-inline: 5%;
+  padding-top: 0;
+}
+.cinema {
+  padding: clamp(32px, 5vw, 74px) 0 64px;
+  overflow: visible;
+}
+.cinema h1 {
+  font-size: clamp(36px, 5.1vw, 74px);
+  font-weight: 500;
+  color: #20201f;
+  letter-spacing: -0.065em;
+  line-height: 1.1;
+  margin: 0 0 clamp(44px, 5vw, 70px);
+  text-wrap: balance;
+}
+.cinema em {
+  position: relative;
+  font-family: Georgia, serif;
+  font-size: 1.1em;
+  color: #244fce;
+}
+.cinema em svg {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  bottom: -5%;
+}
+.entry {
+  text-align: left;
+  align-self: start;
+  min-width: 0;
+}
+.cinema button {
+  cursor: pointer;
+}
+.still {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #eae7de;
+}
+.entry strong,
+.entry small {
+  display: block;
+}
+.entry strong {
+  margin-top: 14px;
+  font-weight: 550;
+  letter-spacing: -0.035em;
+  font-size: clamp(19px, 1.6vw, 24px);
+}
+.entry small {
+  font-size: 15px;
+  color: #60605c;
+  margin-top: 3px;
+}
+.play,
+.note {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  border-radius: 40px;
+}
+.play {
+  padding: 14px;
+  color: #161616;
+  background: #fff;
+}
+.note {
+  background: #111d;
+  color: #fff;
+  font:
+    500 13px/1.3 Arial,
+    sans-serif;
+  padding: 8px 13px;
+  letter-spacing: normal;
+}
+.entry:is(:hover, :focus-visible) .play {
+  background: #244fce;
+  color: white;
+}
+.oxygen {
+  background:
+    radial-gradient(circle at 85% 110%, #dbfdff, transparent 55%),
+    linear-gradient(130deg, #173952, #5894ae 60%, #accacc);
+  color: white;
+  font:
+    italic 78px Georgia,
+    serif;
+}
+.sketch {
+  background-color: #f5e9c9;
+  background-image: radial-gradient(#cabd9e 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: #363125;
+}
+.viewer a {
+  color: white;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .still,
+  .play,
+  .sketch svg,
+  .oxygen span:first-child {
+    transition: transform 0.42s cubic-bezier(0.2, 0.9, 0.25, 1.4);
+  }
+  button.entry:is(:hover, :focus-visible) .still {
+    transform: translateY(-5px) rotate(-1deg);
+  }
+  button.entry:nth-child(even):is(:hover, :focus-visible) .still {
+    transform: translateY(-5px) rotate(1deg);
+  }
+  .entry:hover .play {
+    transform: scale(1.12);
+  }
+  .sketch:hover svg {
+    transform: rotate(-12deg);
+  }
+  .oxygen:hover span:first-child {
+    transform: translateY(-8px) scale(1.08);
+  }
+}
+body:has(.cinema dialog[open]) {
+  overflow: hidden;
+}
+.cinema dialog {
+  margin: auto;
+  background: none;
+  color: white;
+  max-width: 96vw;
+}
+.cinema dialog::backdrop {
+  background: #030507f5;
+}
+.viewer {
+  display: grid;
+  gap: 10px;
+  justify-items: end;
+}
+.viewer img {
+  width: auto;
+  height: auto;
+  max-height: 85dvh;
+  max-width: 92vw;
+}
+.viewer iframe {
+  width: min(94vw, 140dvh, 1500px);
+  aspect-ratio: 16/9;
+}
