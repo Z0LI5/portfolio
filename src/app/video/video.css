@@ -1,6 +1,3 @@
-body:has(.cinema) {
-  background: #faf9f5;
-}
 body:has(.cinema) main {
   max-width: 1296px;
   padding-inline: 5%;

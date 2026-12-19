@@ -2,7 +2,7 @@
 @import "katex/dist/katex.min.css";
 
 :root {
-  --background: #ffffff;
+  --background: #faf9f5;
   --foreground: #37352f;
   --foreground-light: #787774;
   --accent: #2383e2; /* Notion blue */

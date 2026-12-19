@@ -7,7 +7,7 @@ export default function SiteHeader() {
   const segment = useSelectedLayoutSegment();
 
   return (
-    <header className="site-header w-full bg-[#faf9f5] py-6">
+    <header className="site-header w-full py-6">
       <div className="mx-auto flex max-w-[1296px] items-center justify-between px-[5%] max-[371px]:flex-col max-[371px]:gap-2.5">
         <Link
           href="/"
