@@ -8,7 +8,7 @@ export default function SiteHeader() {
 
   return (
     <header className="site-header w-full py-6">
-      <div className="mx-auto flex max-w-[1296px] items-center justify-between px-[5%] max-[371px]:flex-col max-[371px]:gap-2.5">
+      <div className="mx-auto flex max-w-[1296px] items-center justify-between px-[5%] max-[520px]:flex-col max-[520px]:gap-2.5">
         <Link
           href="/"
           aria-current={segment === null ? "page" : undefined}
@@ -23,19 +23,36 @@ export default function SiteHeader() {
           >
             Projects
           </Link>
-          <a
-            href="https://nikhildevisetty.mypixieset.com/"
-            target="_blank"
-            rel="noopener"
-          >
-            Photos
-          </a>
           <Link
             href="/video"
             aria-current={segment === "video" ? "page" : undefined}
           >
             Video
           </Link>
+          <a
+            href="https://nikhildevisetty.mypixieset.com/"
+            className="whitespace-nowrap"
+            target="_blank"
+            rel="noopener"
+          >
+            Photos <span aria-hidden="true">↗</span>
+            <span className="sr-only">
+              {" "}
+              (external site, opens in a new tab)
+            </span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/nikhil-devisetty/"
+            className="whitespace-nowrap"
+            target="_blank"
+            rel="noopener"
+          >
+            LinkedIn <span aria-hidden="true">↗</span>
+            <span className="sr-only">
+              {" "}
+              (external site, opens in a new tab)
+            </span>
+          </a>
         </nav>
       </div>
     </header>

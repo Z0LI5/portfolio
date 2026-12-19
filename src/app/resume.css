@@ -1,0 +1,116 @@
+main:has(.resume) {
+  max-width: 1296px;
+  padding: 0 5%;
+  overflow-x: clip;
+}
+.resume {
+  --ink: #20201f;
+  --blue: #244fce;
+  --rule: 1px solid #d6d7d4;
+  color: var(--ink);
+}
+.resume :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font-weight: 520;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+.resume h1 {
+  font-size: clamp(42px, 5.5vw, 76px);
+}
+.resume h2 {
+  font-size: clamp(36px, 4vw, 60px);
+}
+.resume h3 {
+  font-size: clamp(23px, 2vw, 30px);
+  letter-spacing: -0.04em;
+}
+.resume p {
+  color: #505254;
+  max-width: 64ch;
+  margin: 12px 0 0;
+}
+.resume a {
+  color: var(--blue);
+  font-weight: 550;
+  display: inline-block;
+  margin-top: 18px;
+}
+.resume a:hover {
+  border-color: currentColor;
+  opacity: 1;
+}
+.intro {
+  padding: clamp(48px, 7vw, 110px) 0;
+}
+.intro p:first-of-type {
+  color: var(--ink);
+  font-size: clamp(20px, 2.1vw, 32px);
+  letter-spacing: -0.035em;
+}
+.intro p + p {
+  max-width: 68ch;
+  font-size: clamp(16px, 1.3vw, 20px);
+}
+.resumeSplit,
+.toolbox {
+  padding: clamp(52px, 7vw, 110px) 0;
+  border-top: var(--rule);
+}
+.resumeSplit {
+  display: grid;
+  grid-template-columns: 34% 1fr;
+  align-items: start;
+}
+.jobTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.jobTop span {
+  color: #585957;
+  font-size: 14px;
+}
+.jobs > div:first-child span {
+  color: var(--blue);
+}
+.jobs > div + div {
+  border-top: var(--rule);
+  margin-top: 38px;
+  padding-top: 38px;
+}
+.resumeSplit strong {
+  font-weight: 500;
+  color: var(--blue);
+  display: block;
+  margin-top: 8px;
+}
+.resumeSplit > a {
+  place-self: center start;
+  margin: 0;
+}
+.skills {
+  margin-top: 36px;
+  gap: 10px;
+}
+.skills > div {
+  border-top: 2px solid var(--blue);
+  padding: 24px 12px 0 0;
+}
+.skills h3 {
+  font-size: 21px;
+}
+@media (max-width: 899px) {
+  .resumeSplit {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+@media (max-width: 700px) {
+  .jobTop {
+    flex-direction: column-reverse;
+  }
+}
