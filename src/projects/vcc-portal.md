@@ -1,7 +1,8 @@
 ---
 title: "VCC Portal — Donations, Services, and Community Platform"
 date: "2025-11-03"
-summary: "A full-stack Next.js platform enabling devotees to donate, request temple services, participate in events, and engage with temple leadership. Built with Prisma, Auth.js, Square Payments, and a fully role-based permissions system."
+cardTitle: "VCC Portal"
+summary: "A community portal where temple members can donate, request services and sign up for events."
 tags: "NEXTjs, Full Stack, Vercel, Prisma"
 ---
 

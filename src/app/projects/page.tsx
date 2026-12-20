@@ -1,22 +1,24 @@
-import Link from "next/link";
+import { GeistSans } from "geist/font/sans";
 import { getAllProjects } from "@/lib/markdown";
 import ProjectCard from "@/components/ProjectCard";
+import styles from "./projects.module.css";
 
-export default async function HomePage() {
+export const metadata = { title: "Projects | Nikhil Devisetty" };
+
+export default async function ProjectsPage() {
   const projects = await getAllProjects();
 
   return (
-    <section className="space-y-10">
-      <h1 className="text-3xl font-bold mb-6">Projects</h1>
-      <div className="space-y-6">
-        {projects.map((project) => (
+    <section className={`${styles.gallery} ${GeistSans.className}`}>
+      <h1 className="w-full max-w-5xl">Projects</h1>
+      <div className="grid grid-flow-dense gap-5 md:grid-cols-2">
+        {projects.map(({ slug, cardTitle, title, date, summary }) => (
           <ProjectCard
-            key={project.slug}
-            slug={project.slug}
-            title={project.title}
-            date={project.date}
-            summary={project.summary}
-            tags={project.tags}
+            key={slug}
+            slug={slug}
+            title={cardTitle ?? title}
+            date={date}
+            summary={summary}
           />
         ))}
       </div>

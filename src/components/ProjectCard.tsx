@@ -5,43 +5,29 @@ interface ProjectCardProps {
   title: string;
   date: string;
   summary: string;
-  tags?: string;
 }
+
+const dateFormat = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  day: "numeric",
+  year: "numeric",
+  timeZone: "UTC",
+});
 
 export default function ProjectCard({
   slug,
   title,
   date,
   summary,
-  tags,
 }: ProjectCardProps) {
-  // Parse tags from comma-separated string
-  const tagArray = tags ? tags.split(",").map((tag) => tag.trim()) : [];
-
   return (
-    <Link href={`/projects/${slug}`}>
-      <div className="border border-neutral-200 rounded-xl p-6 hover:border-accent transition-colors bg-white">
-        <h2 className="text-xl font-semibold group-hover:text-accent">
-          {title}
-        </h2>
-        <p className="text-sm text-neutral-400 mt-1">{date}</p>
-
-        {/* Tags */}
-        {tagArray.length > 0 && (
-          <div className="flex flex-wrap gap-2 mt-3">
-            {tagArray.map((tag, index) => (
-              <span
-                key={index}
-                className="text-xs px-2 py-1 bg-neutral-100 text-neutral-600 rounded-md"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
-        )}
-
-        <p className="mt-3 text-neutral-500">{summary}</p>
+    <Link href={`/projects/${slug}`} aria-labelledby={`title-${slug}`}>
+      <div className="flex items-baseline justify-between gap-3">
+        <h2 id={`title-${slug}`}>{title}</h2>
+        <time dateTime={date}>{dateFormat.format(new Date(date))}</time>
       </div>
+      <p>{summary}</p>
+      <span aria-hidden="true">→</span>
     </Link>
   );
 }

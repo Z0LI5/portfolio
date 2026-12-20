@@ -1,7 +1,8 @@
 ---
 title: Induction Heating Device for Automated Soldering — EOSPACE
-date: 09/12/24
-summary: A compact 100 kHz induction heating system designed to automate the soldering of stainless-steel tubes, replacing a manual soldering-iron process and significantly speeding up manufacturing for EOSPACE.
+date: "2024-09-12"
+cardTitle: "Induction soldering"
+summary: "A 100 kHz induction heater that automates soldering for stainless steel tubes at EOSPACE."
 tags: electrical engineering, power electronics, embedded systems, hardware design
 ---
 

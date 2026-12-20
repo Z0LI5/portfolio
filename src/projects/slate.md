@@ -1,7 +1,8 @@
 ---
 title: "Slate — AI-Powered Producer for Film Scheduling & Breakdown"
 date: "2025-11-03"
-summary: "A full-stack web platform that helps film producers generate schedules, organize scenes, track resources, and automate production prep using AI."
+cardTitle: "Slate"
+summary: "A film planning tool that breaks scripts into scenes, tracks cast and crew availability, and builds shooting schedules."
 tags: "Full Stack, AI, Film, Scheduling"
 ---
 

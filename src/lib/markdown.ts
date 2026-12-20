@@ -33,6 +33,7 @@ export async function getAllProjects() {
     return { slug, ...data } as {
       slug: string;
       title: string;
+      cardTitle?: string;
       date: string;
       summary: string;
       tags?: string; // ✅ Add tags
