@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
+import styles from "../projects.module.css";
 
 interface ProjectPageClientProps {
   project: {
@@ -23,7 +24,7 @@ export default function ProjectPageClient({ project }: ProjectPageClientProps) {
   const router = useRouter();
 
   return (
-    <article className="prose prose-neutral max-w-none">
+    <article className={`${styles.project} prose prose-neutral max-w-none`}>
       <button
         onClick={() => router.push("/projects")}
         className="mb-6 px-4 py-2  rounded-lg hover:border-accent hover:text-accent transition-colors flex items-center gap-2"
